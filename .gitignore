@@ -1,0 +1,9 @@
+﻿# Local configuration and secrets
+.local/
+.env*
+credentials
+*.pem
+
+# Terraform local data and state
+*.tfstate*
+.terraform/
